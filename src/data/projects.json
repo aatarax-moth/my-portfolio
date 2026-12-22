@@ -2,7 +2,7 @@
     {
         "id": 1,
         "showMain": true,
-        "spotlight": false,
+        "spotlight": true,
         "title": "CiiLOCK Engineering",
         "thumbnail": "/projects/ciilock.png",
         "description": "A custom-built static website crafted with pure HTML, CSS, and JavaScript, featuring a tactile, hardware-inspired UI to showcase multi-brand, multi-product lineups.",
@@ -99,7 +99,7 @@
     },
     {
         "id": 7,
-        "showMain": false,
+        "showMain": true,
         "spotlight": false,
         "title": "Pivotron - Motion Study",
         "thumbnail": "/projects/pivotron.png",
@@ -118,14 +118,17 @@
         "id": 8,
         "showMain": false,
         "spotlight": false,
-        "title": "How To Instructions - Sashless Kitset",
-        "thumbnail": "/projects/sashless-kitset.png",
-        "shortDescription": "Simple HTML Project",
-        "description": "A clean and straightforward HTML project featuring minimal styling and an easy-to-navigate layout. Built for clarity, responsiveness, and quick customisation—ideal for learning, prototyping, or as a foundation for further development.",
-        "link": "https://ciilock.com/catalogues/V5Q5-0625425",
+        "title": "Frame IQ",
+        "thumbnail": "/projects/frame-iq.png",
+        "shortDescription": "Supplier-specific window and glass selection tool",
+        "description": "A practical selection tool that turns NatHERS report data into clear window and glass recommendations tailored to the suppliers you work with.",
+        "link": "https://lab.siigmatic.com.au/",
         "software": ["VS Code"],
         "topics": [
-            "Simple HTML Design"
+            "Functional Tool",
+            "NatHERS Report Analysis",
+            "System Fit Calculation",
+            "Supplier-Specific Recommendations"
           ],
         "languages": ["HTML"]
     },
@@ -133,15 +136,39 @@
         "id": 9,
         "showMain": false,
         "spotlight": false,
-        "title": "How To Instructions - Volta",
-        "thumbnail": "/projects/how-to-volta.png",
-        "shortDescription": "Simple HTML Project",
-        "description": "A clean and straightforward HTML project featuring minimal styling and an easy-to-navigate layout. Built for clarity, responsiveness, and quick customisation—ideal for learning, prototyping, or as a foundation for further development.",
-        "link": "https://ciilock.com/catalogues/guides/volta",
+        "title": "Kaizen",
+        "thumbnail": "/projects/kaizen.png",
+        "shortDescription": "In-house KPI tracking and ticketing platform",
+        "description": "An internal KPI tracking and ticketing platform designed to make team communication, issue management, and day-to-day coordination easier.",
+        "link": null,
+        "availability": "internal",
         "software": ["VS Code"],
         "topics": [
-            "Simple HTML Design"
+            "Internal KPI Tracking",
+            "Ticketing Platform",
+            "Team Communication",
+            "Confidential In-House Tool"
           ],
-        "languages": ["HTML"]
+        "languages": []
+    },
+    {
+        "id": 10,
+        "showMain": false,
+        "spotlight": false,
+        "title": "Render Studio - WIP",
+        "thumbnail": "/projects/work-in-progress.png",
+        "shortDescription": "In-house Blender render workflow in development",
+        "description": "An in-house render studio built around the Blender engine, connecting directly to SolidWorks directories and the product server database. The current focus is refining its functions and shaping a faster, more intuitive workflow for everyday use.",
+        "link": null,
+        "availability": "work-in-progress",
+        "software": [],
+        "topics": [
+            "Work in Progress",
+            "Blender Render Engine",
+            "SolidWorks Integration",
+            "Product Database Workflow",
+            "UX Workflow Refinement"
+        ],
+        "languages": []
     }
 ]

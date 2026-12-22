@@ -4,7 +4,7 @@ function Description() {
   return (
     <Container>
       <div
-        className="mt-24 flex flex-row gap-16 max-[1160px]:flex-col max-[767px]:gap-8"
+        className="mx-auto mt-24 flex w-full max-w-[1180px] flex-row gap-16 max-[1160px]:flex-col max-[767px]:gap-8"
         data-reveal
         style={{ "--reveal-delay": "80ms" }}
       >

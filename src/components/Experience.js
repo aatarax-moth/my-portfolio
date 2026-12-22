@@ -92,7 +92,7 @@ function ExperienceCard({ experience, revealDelayMs }) {
 
         <button
           type="button"
-          className="flex h-7 w-7 cursor-pointer items-center justify-center rounded-full border-0 bg-transparent p-0 text-inherit hover:bg-black/8"
+          className="motion-sway flex h-7 w-7 cursor-pointer items-center justify-center rounded-full border-0 bg-transparent p-0 text-inherit hover:bg-black/8"
           onClick={toggleExpanded}
           aria-expanded={expanded}
           aria-label={expanded ? "Collapse role details" : "Expand role details"}
@@ -122,10 +122,14 @@ function ExperienceCard({ experience, revealDelayMs }) {
 export default function Experience({ data = experienceData }) {
   return (
     <Container>
-      <div className="mt-16" data-reveal style={{ "--reveal-delay": "140ms" }}>
-        <h1 className="m-0 text-orange">My Experience</h1>
+      <div className="mx-auto mt-24 flex w-full max-w-[1180px] items-end justify-between border-b border-black/10 pb-5" data-reveal style={{ "--reveal-delay": "140ms" }}>
+        <div>
+          <p className="mb-2 font-mono text-[0.7rem] font-semibold uppercase tracking-[0.28em] text-orange">03 / Work history</p>
+          <h1 className="m-0 text-4xl font-bold tracking-tight text-black sm:text-5xl">Experience<span className="text-orange">.</span></h1>
+        </div>
+        <span className="motion-float hidden rounded-full border border-orange/30 bg-orange/5 px-3 py-1.5 font-mono text-xs text-orange sm:inline-flex">Open to interesting work</span>
       </div>
-      <div className="mt-8 flex flex-col gap-4">
+      <div className="mx-auto mt-8 flex w-full max-w-[1180px] flex-col gap-4">
         {data.map((experience, index) => (
           <ExperienceCard
             key={`${experience.company}-${experience.role}`}

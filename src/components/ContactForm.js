@@ -66,23 +66,25 @@ function ContactForm() {
     return (
         <Container>
             <div
-                className="mt-16 rounded-xl transition duration-420 ease-portfolio focus-within:-translate-y-px focus-within:shadow-[0_18px_44px_rgba(0,0,0,0.08)] max-[640px]:mt-16"
+                className="mx-auto mt-24 grid w-full max-w-[1180px] overflow-hidden rounded-3xl border border-black/10 bg-white/60 shadow-[0_18px_60px_rgba(26,28,35,0.08)] backdrop-blur-xl transition duration-420 ease-portfolio focus-within:-translate-y-px focus-within:shadow-[0_22px_70px_rgba(26,28,35,0.12)] lg:grid-cols-[0.8fr_1.2fr]"
                 id="contact"
                 data-reveal
                 style={{ "--reveal-delay": "160ms" }}
             >
-                <div className="mb-8 text-left">
-                    <h2 className="mb-2 text-[1.875rem] font-bold text-[#111827]">Contact Me</h2>
-                    <p className="text-[0.95rem] text-[#6b7280]">Have a question or want to work together? Send a message!</p>
+                <div className="bg-black p-8 text-left text-bg sm:p-12">
+                    <p className="mb-4 font-mono text-[0.7rem] font-semibold uppercase tracking-[0.28em] text-orange">04 / Contact</p>
+                    <h2 className="mb-4 text-4xl font-bold tracking-tight text-bg">Got a product to untangle?<span className="text-orange">.</span></h2>
+                    <p className="max-w-sm text-[0.95rem] leading-7 text-bg/65">Bring me into your product and I’ll get up to speed quick, spot the leverage, and help move it forward. Fun to work with, strategic at heart, and uncompromising on the finished result.</p>
                 </div>
 
+                <div className="p-8 sm:p-12">
                 {status === "success" ? (
                     <div className="animate-pop-in p-6 text-center">
                         <h3 className="mb-2 text-2xl text-[#111827]">Thank You!</h3>
                         <p className="mb-6 text-[#4b5563]">Your message has been sent successfully. I'll get back to you shortly.</p>
                         <button 
                             type="button"
-                            className="cursor-pointer rounded-lg border-[1.5px] border-orange bg-transparent px-5 py-2.5 text-[0.9rem] font-semibold text-orange hover:bg-orange-light" 
+                            className="cursor-pointer rounded-full border border-orange bg-transparent px-5 py-2.5 text-[0.9rem] font-semibold text-orange shadow-[0_4px_14px_rgba(254,119,67,0.1)] transition duration-220 ease-portfolio hover:-translate-y-0.5 hover:bg-orange hover:text-white hover:shadow-[0_10px_24px_rgba(254,119,67,0.24)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange/45 focus-visible:ring-offset-2" 
                             onClick={() => setStatus("idle")}
                         >
                             Send another message
@@ -142,7 +144,7 @@ function ContactForm() {
 
                         <button 
                             type="submit" 
-                        className="mt-2 flex cursor-pointer items-center justify-center rounded-full border-0 bg-orange px-6 py-3.5 text-base font-semibold text-white transition duration-220 ease-portfolio hover:-translate-y-px hover:bg-orange-hover hover:shadow-[0_4px_12px_rgba(249,115,22,0.25)] disabled:cursor-not-allowed disabled:opacity-75" 
+                        className="mt-2 flex cursor-pointer items-center justify-center rounded-full border border-orange bg-orange px-6 py-3.5 text-base font-semibold text-white shadow-[0_8px_20px_rgba(254,119,67,0.2)] transition duration-220 ease-portfolio hover:-translate-y-0.5 hover:border-orange-hover hover:bg-orange-hover hover:shadow-[0_14px_30px_rgba(254,119,67,0.3)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange/45 focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-75 disabled:hover:translate-y-0 disabled:hover:shadow-none" 
                             disabled={status === "submitting"}
                         >
                             {status === "submitting" ? (
@@ -155,6 +157,7 @@ function ContactForm() {
                         </button>
                     </form>
                 )}
+                </div>
             </div>
         </Container>
     );

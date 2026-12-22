@@ -4,38 +4,39 @@
     "company": "CiiLOCK Engineering",
     "role": "Digital Product Developer",
     "shortSummary": "Leading end-to-end design, development, and maintenance of multiple web apps.",
-    "summary": "Leading end-to-end design, development, and ongoing maintenance of multiple web apps — developing new features, troubleshooting and fixing bugs, and managing APIs, code repositories, Cloudflare, SEO, and Google Analytics. Also created automation and web scraping scripts, conducted code logic reviews, troubleshot CRM systems, and designed both 3D models and physical brand assets. Based in Melbourne, VIC.",
+    "summary": "Owning end-to-end product delivery, strategic UX engineering, and multi-build maintenance from initial prototyping through production. Directs system architecture, code structure, and dev workflows—governing APIs, repositories, Cloudflare, SEO, analytics, automation scripts, and CRM integrations while conducting logic reviews and overseeing 3D and physical brand assets for scalable, reliable end products.",
     "skills": [
-      "Web Development",
-      "API Management",
-      "Cloudflare",
-      "SEO",
-      "Google Analytics",
-      "Web Scraping",
-      "Product Development",
-      "Project Management",
-      "Version Control",
-      "3D Modelling"
+      "Strategic UX & Systems Design",
+      "Digital & System Architecture",
+      "AI Workflow Orchestration",
+      "Rapid Prototyping & Validation",
+      "API & Integration Governance",
+      "Cloud & Edge Operations",
+      "Production Maintenance & QA",
+      "Product & Delivery Ownership",
+      "3D & Spatial Asset Direction"
     ],
     "startDate": "2024-01",
     "timeframe": "Jan 2024 - Present",
     "currentlyActive": true
   },
   {
-    "status": "Self-Employed",
-    "company": "Vikyne Labs",
-    "role": "Technical Lead",
-    "shortSummary": "End-to-end full-stack solutions across diverse sectors, from prototype to deployment.",
-    "summary": "Building end-to-end full-stack solutions across diverse sectors, taking projects from initial prototype through to full deployment.",
-    "skills": [
-      "Full-Stack Development",
-      "Web Development",
-      "Prototyping"
-    ],
-    "startDate": "2022-08",
-    "timeframe": "Aug 2022 - Present",
-    "currentlyActive": true
-  },
+  "status": "Self-Employed",
+  "company": "Vikyne Labs",
+  "role": "Product & Systems Lead",
+  "shortSummary": "End-to-end product architecture, strategic UX engineering, and governed AI-assisted delivery from prototype to maintained production.",
+  "summary": "Owns multi-sector digital products from initial framing and prototyping through deployment and long-term maintenance. Combines strategic UX engineering with architectural oversight and controlled AI workflows—governing system boundaries, release quality, and scalable outputs rather than manual feature-by-feature coding.",
+  "skills": [
+    "Strategic UX & Systems Design",
+    "Digital & System Architecture",
+    "AI Workflow Orchestration",
+    "Rapid Prototyping & Validation",
+    "Production Maintenance & QA"
+  ],
+  "startDate": "2022-08",
+  "timeframe": "Aug 2022 - Present",
+  "currentlyActive": true
+},
   {
     "status": "Full-Time",
     "company": "Forethought Marketing",

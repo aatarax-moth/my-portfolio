@@ -33,9 +33,12 @@
     margin: 0;
     overflow-x: hidden;
     background-color: var(--color-bg);
-    background-image: url("assets/background.svg");
+    background-image: radial-gradient(circle at 84% 8%, rgba(254, 119, 67, 0.13), transparent 24rem),
+      radial-gradient(circle at 12% 48%, rgba(26, 28, 35, 0.045), transparent 22rem),
+      url("assets/background.svg");
     background-repeat: repeat;
-    background-size: 600px 600px;
+    background-size: auto, auto, 600px 600px;
+    background-attachment: fixed;
     color: var(--color-black);
     font-family: var(--font-sans);
     -webkit-font-smoothing: antialiased;
@@ -56,11 +59,29 @@
   }
 
   :where(a, button, [role="button"]):active { transform: translateY(0.5px); }
+
+  ::selection {
+    background-color: var(--color-orange);
+    color: var(--color-bg);
+  }
 }
 
 @layer components {
   .duration-220 { transition-duration: 220ms; }
   .duration-420 { transition-duration: 420ms; }
+
+  .motion-float { animation: motionFloat 6s ease-in-out infinite; }
+  .motion-drift { animation: motionDrift 8s ease-in-out infinite alternate; }
+  .motion-pulse-line { animation: motionPulseLine 3.5s ease-in-out infinite; }
+  .motion-glow { animation: motionGlow 4s ease-in-out infinite alternate; }
+  .motion-sway { animation: motionSway 5s ease-in-out infinite; transform-origin: center; }
+  .ambient-globe-spin { animation: ambientGlobeSpin 28s linear infinite; transform-origin: center; }
+  .ambient-orbit { animation: ambientOrbit 18s linear infinite; transform-origin: center; }
+  .ambient-line { stroke-dashoffset: 0; animation: ambientDash 12s linear infinite; }
+  .ambient-line-delay-1 { animation-delay: -4s; }
+  .ambient-line-delay-2 { animation-delay: -8s; animation-duration: 16s; }
+  .ambient-dot { animation: ambientDot 4s ease-in-out infinite; }
+  .ambient-dot-delay { animation-delay: -2s; }
 
   .js [data-reveal].reveal--pending {
     opacity: 0;
@@ -95,6 +116,46 @@
 }
 
 @keyframes spin { to { transform: rotate(360deg); } }
+
+@keyframes motionFloat {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+}
+
+@keyframes motionDrift {
+  0% { transform: translate3d(-3px, 0, 0); }
+  100% { transform: translate3d(3px, -4px, 0); }
+}
+
+@keyframes motionPulseLine {
+  0%, 100% { transform: scaleY(0.94); opacity: 0.78; }
+  50% { transform: scaleY(1.04); opacity: 1; }
+}
+
+@keyframes motionGlow {
+  0% { box-shadow: 0 0 24px rgba(254, 119, 67, 0.18); }
+  100% { box-shadow: 0 0 48px rgba(254, 119, 67, 0.36); }
+}
+
+@keyframes motionSway {
+  0%, 100% { transform: rotate(-1deg); }
+  50% { transform: rotate(1deg); }
+}
+
+@keyframes ambientGlobeSpin { to { transform: rotate(360deg); } }
+
+@keyframes ambientOrbit {
+  to { transform: rotate(-360deg); }
+}
+
+@keyframes ambientDash {
+  to { stroke-dashoffset: -160; }
+}
+
+@keyframes ambientDot {
+  0%, 100% { opacity: 0.25; transform: scale(0.75); }
+  50% { opacity: 0.75; transform: scale(1.4); }
+}
 
 @media (prefers-reduced-motion: reduce) {
   html:focus-within { scroll-behavior: auto; }
